@@ -21,12 +21,12 @@ export const DataProvider = ({ children }) => {
   useEffect(() => {
     const mockNodes = [
       { id: 'node_001', name: 'Juan Pérez', type: 'colmena', lat: -34.6037, lng: -58.3816, userId: 2 },
-      { id: 'node_002', name: 'María García', type: 'colmena', lat: -34.6137, lng: -58.3916, userId: 3 },
-      { id: 'node_003', name: 'Carlos López', type: 'colmena', lat: -34.6237, lng: -58.4016, userId: 4 },
-      { id: 'node_004', name: 'Ana Martínez', type: 'colmena', lat: -34.6337, lng: -58.4116, userId: 5 },
       { id: 'node_A_001', name: 'Juan Pérez', type: 'Ambiente', lat: -34.6037, lng: -58.3816, userId: 2 },
+      { id: 'node_002', name: 'María García', type: 'colmena', lat: -34.6137, lng: -58.3916, userId: 3 },
       { id: 'node_A_002', name: 'María García', type: 'Ambiente', lat: -34.6137, lng: -58.3916, userId: 3 },
+      { id: 'node_003', name: 'Carlos López', type: 'colmena', lat: -34.6237, lng: -58.4016, userId: 4 },
       { id: 'node_A_003', name: 'Carlos López', type: 'Ambiente', lat: -34.6237, lng: -58.4016, userId: 4 },
+      { id: 'node_004', name: 'Ana Martínez', type: 'colmena', lat: -34.6337, lng: -58.4116, userId: 5 },
       { id: 'node_A_004', name: 'Ana Martínez', type: 'Ambiente', lat: -34.6337, lng: -58.4116, userId: 5 }
     ];
 

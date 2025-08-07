@@ -252,6 +252,7 @@ const HistoricalChart = ({ nodeId, nodeName }) => {
         </div>
       </div>
 
+      <p className='text-sm text-gray-500 mb-2 text-center'>Haz click en Temperatura, Humedad o Peso para ocultar o mastrar en el grafico</p>
       <div className="flex-1 min-h-[300px] lg:min-h-[400px]">
         {chartData ? (
           <Line data={chartData} options={options} />
